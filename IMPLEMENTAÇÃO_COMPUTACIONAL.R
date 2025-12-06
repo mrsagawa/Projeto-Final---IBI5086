@@ -203,7 +203,6 @@ ggplot(dados_long, aes(x = Genus, y = Abundancia)) +
 Genus <- dados_microbioma[ , grepl("^Genus", names(dados_microbioma)) ]
 Genus_log <- log(Genus)
 Genus <- Genus_log - exp(rowMeans(Genus_log))
-head(Genus)
 
 # Calcular centróides
 
